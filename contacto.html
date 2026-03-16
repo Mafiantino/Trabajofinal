@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0"> <title>Contacto | IES El Caminas</title>
+    <meta property="og:title" content="Contacta con IES El Caminas">
+    <meta property="og:image" content="img/fachada.jpg">
+    <link rel="icon" href="img/favicon.ico"> <link rel="stylesheet" href="index.css"> <link rel="stylesheet" href="estilos.css"> </head>
+<body>
+    <header> <h1>IES EL CAMINAS</h1>
+        <nav> <ul> <li><a href="index.html">Inicio</a></li>
+                <li><a href="estudios.html">Estudios</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="form-main"> <h2>Solicitud de Información / Matrícula</h2>
+        
+        <form action="https://ies-el-caminas-ficticio.edu/enviar" method="POST">
+            
+            <fieldset>
+                <legend>Datos Personales</legend> <div class="form-group">
+                    <label for="nombre_completo">Nombre y Apellidos:</label> <input type="text" id="nombre_completo" name="nombre" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="user_email">Correo Electrónico:</label> <input type="email" id="user_email" name="email" placeholder="ejemplo@correo.com" required> </div>
+
+                <div class="form-group">
+                    <label for="fecha_nacimiento">Fecha de Nacimiento:</label> <input type="date" id="fecha_nacimiento" name="nacimiento"> </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Preferencias Académicas</legend>
+                <div class="form-group">
+                    <label for="curso_interes">Curso en el que desea matricularse:</label>
+                    <select id="curso_interes" name="curso"> <option value="eso">ESO</option>
+                        <option value="bach">Bachillerato</option>
+                        <option value="daw">GS Desarrollo de Aplicaciones Web (DAW)</option>
+                        <option value="asir">GS Adm. de Sistemas Informáticos (ASIR)</option>
+                        <option value="smr">GM Sistemas Microinformáticos (SMR)</option>
+                    </select>
+                </div>
+
+                <div class="form-check">
+                    <input type="checkbox" id="politica_privacidad" name="privacidad" required> <label for="politica_privacidad">He leído y acepto la política de privacidad obligatoria.</label> </div>
+            </fieldset>
+
+            <button type="submit" class="btn-enviar">Enviar Matriculación</button>
+        </form>
+    </main>
+
+    <footer> <p>IES El Caminas - Castellón de la Plana, 2026</p>
+    </footer>
+</body>
+</html>

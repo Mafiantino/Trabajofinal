@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Estudios | IES El Caminas</title>
+    <link rel="stylesheet" href="index.css" />
+    <link rel="stylesheet" href="estudios.css" />
+  </head>
+  <body>
+    <header>
+      <div class="header-content">
+        <h1>IES EL CAMINAS</h1>
+        <p>Formación Profesional y Secundaria</p>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="estudios.html">Estudios</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main class="container">
+      <h2>Horario de 1º DAW (Mañana)</h2>
+      <table class="horario-pro">
+        <thead>
+          <tr>
+            <th>Hora</th>
+            <th>Lunes</th>
+            <th>Martes</th>
+            <th>Miércoles</th>
+            <th>Jueves</th>
+            <th>Viernes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>08:00 - 10:00</td>
+            <td class="asig-orange">Sistemas</td>
+            <td class="asig-blue" rowspan="2">Programación</td>
+            <td class="asig-orange">Sistemas</td>
+            <td class="asig-blue">Bases de Datos</td>
+            <td class="asig-green">Entornos</td>
+          </tr>
+          <tr>
+            <td>10:00 - 11:00</td>
+            <td class="asig-blue">Bases de Datos</td>
+            <td class="asig-green">Fol</td>
+            <td class="asig-blue">Bases de Datos</td>
+            <td class="asig-blue">Programación</td>
+          </tr>
+          <tr class="recreo-row">
+            <td>11:00 - 11:30</td>
+            <td colspan="5">DESCANSO / RECREO</td>
+          </tr>
+          <tr>
+            <td>11:30 - 14:30</td>
+            <td class="asig-blue">Programación</td>
+            <td class="asig-orange">Lenguaje de Marcas</td>
+            <td class="asig-blue">Programación</td>
+            <td class="asig-orange">Sistemas</td>
+            <td class="asig-blue">Bases de Datos</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="6">Aula 204 - Planta 2</td>
+          </tr>
+        </tfoot>
+      </table>
+
+      <section class="oferta-educativa">
+        <h3>Ciclos Formativos</h3>
+        <details>
+          <summary>
+            Grado Superior en DAW (Desarrollo de Aplicaciones Web)
+          </summary>
+          <p>
+            Enfoque en tecnologías Frontend y Backend. Profesores: Sergio G.,
+            Marta V.
+          </p>
+        </details>
+        <details>
+          <summary>Grado Superior en ASIR (Administración de Sistemas)</summary>
+          <p>
+            Configuración de redes y servidores. Profesores: Alberto T., Laura
+            M.
+          </p>
+        </details>
+        <details>
+          <summary>Grado Medio en SMR (Sistemas Microinformáticos)</summary>
+          <p>
+            Montaje y mantenimiento de equipos. Profesores: Juan R., Elena B.
+          </p>
+        </details>
+      </section>
+
+      <div class="canvas-wrapper">
+        <h3>Identidad del Centro</h3>
+        <canvas id="logoCanvas" width="250" height="120"></canvas>
+      </div>
+    </main>
+
+    <script>
+      const c = document.getElementById("logoCanvas");
+      const ctx = c.getContext("2d");
+      
+      ctx.fillStyle = "#00547b";
+      ctx.beginPath();
+      ctx.arc(60, 60, 50, 0, 2 * Math.PI);
+      ctx.fill();
+      ctx.fillStyle = "#ff8c00";
+      ctx.fillRect(120, 35, 80, 50);
+    </script>
+  </body>
+</html>
